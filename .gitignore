@@ -1,0 +1,18 @@
+# --- Flutter / Dart (phone/) ---
+**/.dart_tool/
+**/.idea/
+**/*.iml
+**/.vscode/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# --- Python (pc/) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
